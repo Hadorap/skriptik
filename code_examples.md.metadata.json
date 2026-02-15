@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_OTHER",
+  "summary": "Пример кода, демонстрирующий реализацию паттерна Strategy для генерации различных типов слайдов PowerPoint: интерфейс SlideGenerator, реализация SlideGeneratorFactory, примеры создания графиков и дашбордов с использованием Apache POI",
+  "updatedAt": "2026-02-15T20:06:12.211373900Z"
+}
